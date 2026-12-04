@@ -1,0 +1,10 @@
+Data: 2026-12-04 14:28:01
+Sistema operacional: Windows 11 10.0 (amd64)
+Java: OpenJDK 64-Bit Server VM 21.0.12+8-LTS (Microsoft)
+CPU: 13th Gen Intel(R) Core(TM) i5-13420H
+Processadores lógicos visíveis para a JVM: 12
+Heap máximo da JVM: 3072 MB
+Dispositivos OpenCL:
+  [0] NVIDIA GeForce RTX 4050 Laptop GPU | GPU | NVIDIA CUDA | OpenCL 3.0 CUDA | 20 unidades de computação | 2130 MHz | 6.140 MB | memória dedicada | driver 621.40
+  [1] Intel(R) UHD Graphics | GPU | Intel(R) OpenCL HD Graphics | OpenCL 3.0 NEO | 48 unidades de computação | 1400 MHz | 9.711 MB | memória compartilhada (integrada) | driver 31.0.101.4146
+Configuração do benchmark: 10 execuções medidas + 3 de aquecimento por configuração; threads [1, 2, 4, 6, 8, 12]; local size GPU 256

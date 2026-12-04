@@ -1,0 +1,12 @@
+# build
+out/
+
+# arquivos grandes gerados pelo benchmark (recriados com: run gerar-dados)
+amostras/geradas/
+
+# zips originais (o conteúdo já está em amostras/ e lib/)
+*.zip
+
+# IDE
+.idea/
+*.iml
